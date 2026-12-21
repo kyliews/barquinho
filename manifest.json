@@ -1,0 +1,22 @@
+{
+  "name": "pulamos juntos",
+  "short_name": "pulamos juntos",
+  "description": "mensagem em formato de slides",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#16213e",
+  "theme_color": "#16213e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 192 192%22><text y=%22.85em%22 x=%2250%22 text-anchor=%22middle%22 font-size=%22160%22>⛵</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22><text y=%22.85em%22 x=%2250%22 text-anchor=%22middle%22 font-size=%22430%22>⛵</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
